@@ -1,2 +1,4 @@
-this is the readme.md
+
+
+Developmental Screenshot:
 ![Alt text](screenshots/dev-rus-1.png)
