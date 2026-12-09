@@ -1,2 +1,2 @@
 this is the readme.md
-![Alt text](screenshots/image.png)
+![Alt text](screenshots/dev-rus-1.png)
